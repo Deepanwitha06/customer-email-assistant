@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-customer-email-assistant"
+version = "1.0.0"
+description = "AI-powered customer email analysis and reply generation using LangChain and Gemini"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=1.7.1",
+    "langchain-core>=1.9.6",
+    "langchain-google-genai>=4.6.1",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "fastapi>=0.168.5",
+    "uvicorn>=0.58.0",
+    "python-dotenv>=1.2.4"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

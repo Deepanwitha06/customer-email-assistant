@@ -1,4 +1,5 @@
-from email_assistant.chains.analysis_chain import analyze_email
+from email_assistant.workflows.analysis_chain import analyze_email
+
 
 email = {
     "sender_name": "Anita",
@@ -9,7 +10,9 @@ email = {
     )
 }
 
+
 result = analyze_email(email)
+
 
 print("\nEmail Analysis:")
 print(result.model_dump_json(indent=4))

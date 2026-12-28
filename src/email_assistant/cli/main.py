@@ -1,7 +1,6 @@
-
-from email_assistant.data import SAMPLE_EMAILS
-from email_assistant.schemas import EmailInput
-from email_assistant.chains.email_chain import process_email
+from email_assistant.data.sample_emails import SAMPLE_EMAILS
+from email_assistant.models.schemas import EmailInput
+from email_assistant.services.email_service import process_email
 
 
 def display_samples():

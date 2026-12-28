@@ -1,5 +1,5 @@
-from email_assistant.chains.analysis_chain import analyze_email
-from email_assistant.chains.reply_chain import generate_reply
+from email_assistant.workflows.analysis_chain import analyze_email
+from email_assistant.workflows.reply_chain import generate_reply
 
 
 email = {
@@ -11,11 +11,9 @@ email = {
     )
 }
 
-# First chain: Analyze the email
 analysis = analyze_email(email)
 
-# Second chain: Generate the reply using the analysis
 reply = generate_reply(email, analysis)
 
-print("\nGenerated Customer Reply:")
+print("\nGenerated Reply:")
 print(reply.model_dump_json(indent=4))
