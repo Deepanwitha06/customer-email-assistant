@@ -8,7 +8,7 @@ from email_assistant.models.schemas import EmailAnalysis, ReplyDraft
 from email_assistant.data.guidelines import REPLY_GUIDELINES
 from email_assistant.prompts.reply_prompt import reply_prompt
 
-from email_assistant.guardrails.token_guardrails import (
+from email_assistant.utils.token_guardrails import (
     validate_prompt_tokens,
     process_structured_response
 )

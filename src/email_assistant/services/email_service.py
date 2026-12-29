@@ -3,11 +3,11 @@ from email_assistant.models.schemas import (
     EmailResponse
 )
 
-from email_assistant.guardrails.input_guardrails import (
+from email_assistant.utils.input_guardrails import (
     validate_email_input
 )
 
-from email_assistant.guardrails.output_guardrails import (
+from email_assistant.utils.output_guardrails import (
     validate_generated_reply
 )
 

@@ -6,7 +6,7 @@ from email_assistant.models.llm import get_llm
 from email_assistant.models.schemas import EmailAnalysis
 from email_assistant.prompts.analysis_prompt import analysis_prompt
 
-from email_assistant.guardrails.token_guardrails import (
+from email_assistant.utils.token_guardrails import (
     validate_prompt_tokens,
     process_structured_response
 )
